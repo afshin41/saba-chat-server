@@ -1,0 +1,19 @@
+{
+  "name": "saba-chat-server",
+  "version": "1.0.0",
+  "description": "Signaling server for Saba Chat (WebRTC P2P chat, voice, file transfer)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.13.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Afshin Ariamenesh",
+  "license": "MIT"
+}
